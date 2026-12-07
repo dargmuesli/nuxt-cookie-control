@@ -1,3 +1,9 @@
+## [10.0.3](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.0.2...10.0.3) (2026-12-07)
+
+### Bug Fixes
+
+* schedule release ([2ccb801](https://github.com/dargmuesli/nuxt-cookie-control/commit/2ccb801ca3c85381de918fb2ded16145e1e1fd07))
+
 ## [10.0.2](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.0.1...10.0.2) (2026-11-25)
 
 ### Bug Fixes
