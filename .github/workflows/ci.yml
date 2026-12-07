@@ -15,7 +15,7 @@ on:
 jobs:
   ci-optimization:
     name: CI optimization
-    uses: dargmuesli/github-actions/.github/workflows/ci-optimization.yml@c920df0241a07d2cbfa1c1b5b1f0bc51c88c7864 # 5.11.1
+    uses: dargmuesli/github-actions/.github/workflows/ci-optimization.yml@ad91fbdcc95c7cdcb07ff3e397b435fdae98ddd2 # 5.11.3
     permissions:
       pull-requests: read
   build:
@@ -34,7 +34,7 @@ jobs:
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       - name: Setup Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           cache: pnpm
           node-version: ${{ matrix.node }}
@@ -54,7 +54,7 @@ jobs:
   release_semantic:
     needs: build
     name: Release (semantic)
-    uses: dargmuesli/github-actions/.github/workflows/release-semantic.yml@c920df0241a07d2cbfa1c1b5b1f0bc51c88c7864 # 5.11.1
+    uses: dargmuesli/github-actions/.github/workflows/release-semantic.yml@ad91fbdcc95c7cdcb07ff3e397b435fdae98ddd2 # 5.11.3
     permissions:
       contents: write
       id-token: write
