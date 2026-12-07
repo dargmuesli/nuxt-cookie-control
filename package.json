@@ -17,7 +17,7 @@
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/module-builder": "1.0.4",
     "@nuxt/schema": "4.7.0",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "eslint": "10.15.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-prettier": "5.5.7",
