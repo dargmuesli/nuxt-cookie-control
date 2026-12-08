@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories:
+      - /
+      - /playground
+    schedule:
+      interval: weekly
+    # Renovate does version updates, so Dependabot opens security updates only.
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: fix
+      prefix-development: chore
+      include: scope
