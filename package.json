@@ -19,21 +19,21 @@
     "@nuxt/schema": "4.7.1",
     "@playwright/test": "1.65.2",
     "eslint": "10.16.0",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "nuxt": "4.7.1",
     "prettier": "3.10.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vue": "3.5.47",
-    "vue-tsc": "3.3.14",
+    "vue-tsc": "3.4.1",
     "webpack": "5.113.0"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0"
+      "version": "12.29.0"
     }
   },
   "engines": {
