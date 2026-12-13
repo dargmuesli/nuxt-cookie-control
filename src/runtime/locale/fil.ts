@@ -15,9 +15,9 @@ export default {
   declineAll: 'Tanggihan lahat',
   here: 'dito',
   iframeBlocked:
-    'Payagan ang mga functional na cookie para makita ang nilalamang ito.',
+    'Payagan ang mga functional na cookie para makita ang nilalamang ito',
   manageCookies: 'Alamin pa at i-customize',
   modalTitle: 'Mga setting ng cookie',
   save: 'I-save',
-  settingsUnsaved: 'May mga setting kang hindi pa nai-save.',
+  settingsUnsaved: 'May mga setting kang hindi pa nai-save',
 } as LocaleStrings
