@@ -1,3 +1,9 @@
+## [10.1.0](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.0.3...10.1.0) (2026-12-13)
+
+### Features
+
+* **locale:** add am, bn, fil, hi, ms, ne, sw and uz ([#356](https://github.com/dargmuesli/nuxt-cookie-control/issues/356)) ([4a7bdf8](https://github.com/dargmuesli/nuxt-cookie-control/commit/4a7bdf844299cccca4504637c81ac0ab62345222))
+
 ## [10.0.3](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.0.2...10.0.3) (2026-12-07)
 
 ### Bug Fixes
