@@ -6,7 +6,7 @@
 
 ![nuxt-cookie-control](https://drive.google.com/a/broj42.com/uc?id=19sFguJo7SKUvmH4xu9DhK9ZXzR6oWLX8)
 
-✅ Translated for: ar, az, be, bg, ca, cs, da, de, en, es, fi, fr, hr, hu, id, it, ja, km, ko, lt, nl, no, oc, pt-BR, pt, pl, ro, rs, ru, sk, sl, sv, tr, uk and zh
+✅ Translated for: am, ar, az, be, bg, bn, ca, cs, da, de, en, es, fi, fil, fr, hi, hr, hu, id, it, ja, km, ko, lt, ms, ne, nl, no, oc, pt-BR, pt, pl, ro, rs, ru, sk, sl, sv, sw, tr, uk, uz and zh
 
 ⚠️ Requires Nuxt 4.6 or later
 
