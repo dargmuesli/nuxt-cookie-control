@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>dargmuesli/renovate-config#1.7.0"],
+  "extends": ["github>dargmuesli/renovate-config#1.8.0"],
   "packageRules": [
     {
       "allowedVersions": "3.0.2",

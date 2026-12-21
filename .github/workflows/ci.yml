@@ -15,7 +15,7 @@ on:
 jobs:
   ci-optimization:
     name: CI optimization
-    uses: dargmuesli/github-actions/.github/workflows/ci-optimization.yml@2c89e4fe138f4c9718544b7a1472c1d85c39d5f6 # 5.11.4
+    uses: dargmuesli/github-actions/.github/workflows/ci-optimization.yml@03564fa089f5e088bdc242f4151f80fabccfd3d4 # 5.12.0
     permissions:
       pull-requests: read
   build:
@@ -54,7 +54,7 @@ jobs:
   release_semantic:
     needs: build
     name: Release (semantic)
-    uses: dargmuesli/github-actions/.github/workflows/release-semantic.yml@2c89e4fe138f4c9718544b7a1472c1d85c39d5f6 # 5.11.4
+    uses: dargmuesli/github-actions/.github/workflows/release-semantic.yml@03564fa089f5e088bdc242f4151f80fabccfd3d4 # 5.12.0
     permissions:
       contents: write
       id-token: write
