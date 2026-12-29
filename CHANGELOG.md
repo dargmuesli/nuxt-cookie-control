@@ -1,3 +1,9 @@
+## [10.1.1](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.1.0...10.1.1) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** bump node-forge from 1.4.6 to 1.5.0 ([#358](https://github.com/dargmuesli/nuxt-cookie-control/issues/358)) ([c932c5c](https://github.com/dargmuesli/nuxt-cookie-control/commit/c932c5cbf2829fc33807f64a11181d778ad02801))
+
 ## [10.1.0](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.0.3...10.1.0) (2026-12-13)
 
 ### Features
