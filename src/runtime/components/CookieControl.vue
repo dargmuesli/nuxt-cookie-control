@@ -360,6 +360,21 @@ const onModalClick = () => {
     isModalActive.value = false
   }
 }
+const loadScripts = (cookies: Cookie[]) => {
+  for (const { src } of cookies) {
+    if (!src) continue
+
+    // a script that is on the page already must not run a second time
+    const isPresent = [...document.head.querySelectorAll('script')].some(
+      (script) => script.getAttribute('src') === src,
+    )
+    if (isPresent) continue
+
+    const script = document.createElement('script')
+    script.src = src
+    document.head.appendChild(script)
+  }
+}
 const setCookies = ({
   cookiesOptionalEnabled: cookiesOptionalEnabledNew,
   isConsentGiven: isConsentGivenNew,
@@ -419,6 +434,11 @@ onMounted(() => {
     isModalActive.value = true
   }
 
+  // consent restored from cookies does not trigger the watcher below, so load the scripts of returning visitors here
+  if (isConsentGiven.value) {
+    loadScripts(cookiesEnabled.value || [])
+  }
+
   // from now on, the bar's visibility is up to the component, so the attribute set by the plugin's head script must not hide it anymore
   watch(
     isConsentGiven,
@@ -439,17 +459,7 @@ watch(
         COOKIE_ID_SEPARATOR,
       )
 
-      for (const cookieEnabled of current || []) {
-        if (!cookieEnabled.src) continue
-
-        const script = document.createElement('script')
-        script.src = cookieEnabled.src
-
-        const headElement = document.getElementsByTagName('head')[0]
-        if (!headElement) return
-
-        headElement.appendChild(script)
-      }
+      loadScripts(current || [])
     } else {
       cookieCookiesEnabledIds.value = undefined
     }

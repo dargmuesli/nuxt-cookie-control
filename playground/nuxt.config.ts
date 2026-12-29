@@ -50,6 +50,7 @@ export default defineNuxtConfig({
               en: 'Privacy Policy',
             },
           },
+          src: 'https://example.com/optional.js',
           targetCookieIds: ['_o', '_p', '_t'],
         },
       ],
