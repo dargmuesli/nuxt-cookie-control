@@ -23,10 +23,10 @@ jobs:
     if: needs.ci-optimization.outputs.continue == 'true'
     strategy:
       matrix:
-        os: [macos-latest, ubuntu-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         node: ['22', '26']
     runs-on: ${{ matrix.os }}
-    steps:
+    steps: &build-steps
       - name: Checkout git repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -51,6 +51,16 @@ jobs:
       - name: Test
         if: matrix.os == 'ubuntu-latest'
         run: pnpm test
+  # Not in `release_semantic.needs`, as jobs fail when GitHub has no macOS runner available.
+  build_macos:
+    needs: ci-optimization
+    if: needs.ci-optimization.outputs.continue == 'true'
+    strategy:
+      matrix:
+        os: [macos-latest]
+        node: ['22', '26']
+    runs-on: ${{ matrix.os }}
+    steps: *build-steps
   release_semantic:
     needs: build
     name: Release (semantic)
