@@ -1,3 +1,9 @@
+## [10.1.2](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.1.1...10.1.2) (2026-12-30)
+
+### Bug Fixes
+
+* **component:** load scripts of accepted cookies on every page load ([#359](https://github.com/dargmuesli/nuxt-cookie-control/issues/359)) ([296629a](https://github.com/dargmuesli/nuxt-cookie-control/commit/296629ab2ddb98e73a60f71d0c75dcde61d797d5))
+
 ## [10.1.1](https://github.com/dargmuesli/nuxt-cookie-control/compare/10.1.0...10.1.1) (2026-12-29)
 
 ### Bug Fixes
